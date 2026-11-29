@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runId": "46270643949",
+      "generatedAt": "2026-11-29T14:03:38.109Z",
+      "overallOk": false,
+      "workflowRunUrl": "https://github.com/SemePro/ai-engineering-portfolio/actions/runs/46270643949",
+      "pwTotal": 0,
+      "pwFailed": 0,
+      "cypressOk": null
+    },
+    {
       "runId": "46152356710",
       "generatedAt": "2026-11-28T14:00:50.370Z",
       "overallOk": false,

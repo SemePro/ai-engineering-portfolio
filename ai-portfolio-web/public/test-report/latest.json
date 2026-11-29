@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T14:00:50.370Z",
+  "generatedAt": "2026-11-29T14:03:38.109Z",
   "environment": "production",
   "targetUrl": "https://www.semefit.com",
   "playwright": {
@@ -17,9 +17,9 @@
     "durationMsTotal": 0
   },
   "cypress": null,
-  "workflowRunUrl": "https://github.com/SemePro/ai-engineering-portfolio/actions/runs/46152356710",
-  "commitSha": "355fbfa",
-  "githubRunId": "46152356710",
+  "workflowRunUrl": "https://github.com/SemePro/ai-engineering-portfolio/actions/runs/46270643949",
+  "commitSha": "f91e9d2",
+  "githubRunId": "46270643949",
   "overallOk": false,
   "placeholder": false
 }
